@@ -1,3 +1,5 @@
+![Plateforme de supervision centralisée](https://repository-images.githubusercontent.com/1159632070/a748466e-6bcf-46c7-ad85-6f7b020cffee)
+
 # Supervision centralisée
 
 Prometheus et Grafana pour surveiller les quinze serveurs de la refonte Ouzbek Global (12 Linux, 3 Windows), avec alertes, accès par rôles et un serveur de supervision lui-même durci.
